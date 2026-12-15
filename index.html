@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skúšobná stránka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Skúšobná stránka</h1>
+    <nav>
+      <a href="#o-nas">O nás</a>
+      <a href="#pocitadlo">Počítadlo</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="o-nas">
+      <h2>Vitaj!</h2>
+      <p>Toto je základná stránka postavená na HTML, CSS a JavaScripte.</p>
+      <button id="tema-btn">Prepnúť tmavý režim</button>
+    </section>
+
+    <section id="pocitadlo">
+      <h2>Počítadlo</h2>
+      <p class="cislo" id="cislo">0</p>
+      <div class="tlacidla">
+        <button id="minus">−</button>
+        <button id="reset">Reset</button>
+        <button id="plus">+</button>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <form id="formular">
+        <input type="text" id="meno" placeholder="Tvoje meno" required>
+        <button type="submit">Odoslať</button>
+      </form>
+      <p id="sprava"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="rok"></span> Skúšobná stránka</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
